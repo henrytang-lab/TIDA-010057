@@ -1,0 +1,10 @@
+Record=TopLevelDocument|FileName=EVM_Hardware.SchDoc|SheetNumber=12
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=FX3_Interface.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=High Voltage Power Supply.SchDoc|SheetNumber=10
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=Input Output Connector.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=LVPS FPGA.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=LVPS RX Supply 1V8.SchDoc|SheetNumber=9
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=LVPS RX Supply 3V3 and 1V2_1.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=LVPS TX Supply 5V and m5V.SchDoc|SheetNumber=9
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=LVPS_FX3_Supply.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=EVM_Hardware.SchDoc|FileName=USB TYPE C Interface.SchDoc|SheetNumber=2
