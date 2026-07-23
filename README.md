@@ -22,3 +22,5 @@ synchronized to an external clock using our integrated
 buffer-divider CDCE949. This design also supports 1-S
 battery input with a normal ultrasound operation of up
 to 2 hours
+
+<img width="459" height="379" alt="image" src="https://github.com/user-attachments/assets/74e80916-7386-4384-9cb7-3d7dff06c82f" />
